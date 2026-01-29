@@ -21,7 +21,13 @@ scp "(deb file)" debian@192.168.6.2 OR debian@192.168.7.2
 
 So far, this fork affects the rc_test_drivers.c file. It adjusts the filepaths of the tests to make them better represent updates that have been made in the filesystem. It isn't ideal, but it works for now
 
-To run, navigate to the base folder "librobotcontrol" and use the "make" command
-After that, navigate to /examples/bin
-Run whichever example you want. For testing the drivers, run "./rc_test_drivers"
+To run, navigate to the base folder "librobotcontrol" and use the "make" command. 
+
+After that, 
+
+cd /examples/bin.
+
+Run whichever example you want. For testing the drivers, run 
+
+"./rc_test_drivers"
 
